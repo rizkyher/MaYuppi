@@ -77,7 +77,7 @@
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-14 sm:h-16 lg:h-20">
                 <!-- Logo - Simplified for mobile -->
-                <a href="/" class="flex items-center gap-2 group mobile-tap-target" aria-label="MA YUPPI Home">
+                <a href="#hero" class="flex items-center gap-2 group mobile-tap-target" aria-label="MA YUPPI Home">
                     <div class="relative w-10 h-10 sm:w-12 sm:h-12">
                         <div class="w-full h-full bg-gradient-to-br from-primary to-accent rounded-lg sm:rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-105 overflow-hidden">
                             <img src="images/logo-MA.png" alt="Logo MA YUPPI" 
@@ -85,13 +85,9 @@
                                  loading="lazy">
                         </div>
                     </div>
-                    <div>
-                        <h1 class="text-sm sm:text-xl font-black font-serif text-primary leading-tight">
-                            MA YUPPI
-                        </h1>
-                        <p class="text-[10px] sm:text-xs text-gray-500 font-medium">
-                            Madrasah Aliyah
-                        </p>
+                    <div class="hidden xs:block">
+                        <h1 class="text-lg sm:text-xl font-black font-serif text-primary leading-tight">MA YUPPI</h1>
+                        <p class="text-xs text-gray-500 font-medium">Madrasah Aliyah</p>
                     </div>
                 </a>
                 
@@ -101,6 +97,8 @@
                         <a href="index.html" class="px-5 py-2.5 text-sm font-semibold text-gray-700 hover:text-primary transition-colors duration-300 rounded-lg">
                             Beranda
                         </a>
+                           
+                        
                         
                         <div class="relative group" x-data="{ open: false }">
                             <button class="px-5 py-2.5 text-sm font-semibold text-gray-700 hover:text-primary transition-colors duration-300 rounded-lg flex items-center gap-1"
@@ -191,6 +189,9 @@
                         
                         <a href="contact.html" class="px-5 py-2.5 text-sm font-semibold text-gray-700 hover:text-primary transition-colors duration-300 rounded-lg">
                             Kontak
+                        </a>
+                        <a href="social-media.html" class="px-5 py-2.5 text-sm font-semibold text-gray-700 hover:text-primary transition-colors duration-300 rounded-lg">
+                            Social Media
                         </a>
                     </nav>
                     

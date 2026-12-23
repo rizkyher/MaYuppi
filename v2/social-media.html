@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://mayuppi.sch.id/images/logo-MA.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://mayuppi.sch.id/images/logo-MA.png">
+    <link rel="apple-touch-icon" href="https://mayuppi.sch.id/images/logo-MA.png">
+    <meta name="theme-color" content="#0a6b33">
+
+   
+  <title>Sosial Media - MA YUPPI</title>
+  <meta name="theme-color" content="#550D61">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#550D61',
+            secondary: '#FFD700',
+            accent: '#7C4E9C',
+            'dark-gray': '#1a1a1a',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Font Awesome & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* Scroll offset agar tidak tertutup navbar fixed */
+    #sosmed-yuppi {
+      scroll-margin-top: 5.5rem;
+    }
+
+    /* Reveal animation (karena di HTML pakai class section-reveal) */
+    .section-reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .section-reveal.visible,
+    #sosmed-yuppi.section-reveal {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* Efek geser ikon panah saat hover */
+    #sosmed-yuppi .group:hover .fa-arrow-up-right-from-square,
+    #sosmed-yuppi .group:hover .fa-chevron-right {
+      transform: translate(2px, -2px);
+      transition: transform 0.2s ease;
+    }
+
+    /* Aspect ratio fallback kalau browser lama tidak support Tailwind aspect-* */
+    #sosmed-yuppi .aspect-square {
+      aspect-ratio: 1 / 1;
+    }
+
+    @media (max-width: 639px) {
+      #sosmed-yuppi .sm\:aspect-square {
+        aspect-ratio: 16 / 10;
+      }
+    }
+
+    /* Ring fokus keyboard biar aksesibel */
+    #sosmed-yuppi a:focus-visible {
+      outline: 2px solid #7C4E9C;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased bg-gray-50 text-dark-gray">
+    <nav class="bg-white shadow-lg border-b border-gray-100 sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+              <a href="#hero" class="flex items-center gap-2 group mobile-tap-target" aria-label="MA YUPPI Home">
+                    <div class="relative w-10 h-10 sm:w-12 sm:h-12">
+                        <div class="w-full h-full bg-gradient-to-br from-primary to-accent rounded-lg sm:rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-105 overflow-hidden">
+                            <img src="images/logo-MA.png" alt="Logo MA YUPPI" 
+                                 class="w-8 h-8 sm:w-10 sm:h-10 object-contain"
+                                 loading="lazy">
+                        </div>
+                    </div>
+                      <div>
+                        <h1 class="text-sm sm:text-xl font-black font-serif text-primary leading-tight">
+                            MA YUPPI
+                        </h1>
+                        <p class="text-[10px] sm:text-xs text-gray-500 font-medium">
+                            Madrasah Aliyah
+                        </p>
+                    </div>
+                </a>
+                <a href="index.html" class="text-primary hover:text-accent transition-colors duration-300 flex items-center gap-2">
+                    <i class="fas fa-arrow-left"></i>
+                    <span class="hidden sm:inline">Kembali ke Beranda</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+  <section id="sosmed-yuppi" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 lg:px-12">
+      <!-- Heading -->
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="text-accent font-bold text-sm uppercase tracking-widest mb-3 inline-block">
+          Kanal Resmi
+        </span>
+        <h2 class="text-3xl md:text-5xl font-serif font-bold text-primary mb-4">
+          Sosial Media MA YUPPI
+        </h2>
+        <p class="text-gray-600 text-base md:text-lg leading-relaxed">
+          Ikuti dokumentasi kegiatan siswa, info PPDB, dan kajian terbaru langsung dari kanal resmi sekolah.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Kolom Kiri: Daftar Kanal ala Menu Galeri -->
+        <div class="lg:col-span-5 bg-white rounded-2xl p-4 sm:p-6 shadow-lg border border-gray-100">
+          <p class="px-3 pb-3 text-xs font-bold uppercase tracking-widest text-gray-400 border-b border-gray-100">
+            Media &amp; Komunitas
+          </p>
+
+          <div class="mt-2 space-y-1">
+            <a href="https://www.instagram.com/ma.yuppi_official/" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-between gap-3 px-3 py-3 rounded-xl hover:bg-purple-50/70 transition-colors group">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+                  <i class="fab fa-instagram text-lg"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-sm sm:text-base font-bold text-gray-800 group-hover:text-primary transition-colors">
+                    Instagram
+                  </div>
+                  <div class="text-xs text-gray-500 truncate">
+                    @ma_yuppi.official · Kegiatan &amp; Reels
+                  </div>
+                </div>
+              </div>
+              <i class="fas fa-arrow-up-right-from-square text-xs text-gray-400 group-hover:text-primary shrink-0"></i>
+            </a>
+
+            <a href="https://www.youtube.com/@MAYUPPISoreang557/featured" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-between gap-3 px-3 py-3 rounded-xl hover:bg-purple-50/70 transition-colors group">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-accent/15 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+                  <i class="fab fa-youtube text-lg"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-sm sm:text-base font-bold text-gray-800 group-hover:text-primary transition-colors">
+                    YouTube
+                  </div>
+                  <div class="text-xs text-gray-500 truncate">
+                    @MAYUPPISoreang557 · Profil &amp; Acara
+                  </div>
+                </div>
+              </div>
+              <i class="fas fa-arrow-up-right-from-square text-xs text-gray-400 group-hover:text-primary shrink-0"></i>
+            </a>
+
+            <a href="https://www.instagram.com/osismayuppi/"
+               class="flex items-center justify-between gap-3 px-3 py-3 rounded-xl hover:bg-purple-50/70 transition-colors group">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+                 <i class="fab fa-instagram text-lg"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-sm sm:text-base font-bold text-gray-800 group-hover:text-primary transition-colors">
+                    Instragram OSIS
+                  </div>
+                  <div class="text-xs text-gray-500 truncate">
+                    Konten Singkat &amp; Kehidupan Sekolah
+                  </div>
+                </div>
+              </div>
+              <i class="fas fa-chevron-right text-xs text-gray-400 group-hover:text-primary shrink-0"></i>
+            </a>
+
+            <!-- <a href="#"
+               class="flex items-center justify-between gap-3 px-3 py-3 rounded-xl hover:bg-purple-50/70 transition-colors group">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-accent/15 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors">
+                  <i class="fab fa-facebook-f text-lg"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-sm sm:text-base font-bold text-gray-800 group-hover:text-primary transition-colors">
+                    Facebook
+                  </div>
+                  <div class="text-xs text-gray-500 truncate">
+                    Pengumuman &amp; Arsip Komunitas
+                  </div>
+                </div>
+              </div>
+              <i class="fas fa-chevron-right text-xs text-gray-400 group-hover:text-primary shrink-0"></i>
+            </a> -->
+
+            <a href="https://wa.me/6281223240815" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-between gap-3 px-3 py-3 rounded-xl hover:bg-purple-50/70 transition-colors group">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-secondary/25 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-secondary transition-colors">
+                  <i class="fab fa-whatsapp text-lg"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-sm sm:text-base font-bold text-gray-800 group-hover:text-primary transition-colors">
+                    WhatsApp Resmi
+                  </div>
+                  <div class="text-xs text-gray-500 truncate">
+                    +62 812-2324-0815 · Layanan PPDB
+                  </div>
+                </div>
+              </div>
+              <i class="fas fa-arrow-up-right-from-square text-xs text-gray-400 group-hover:text-primary shrink-0"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Kartu Sorotan + Grid Feed/Galeri Mini -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Banner Kanal Utama -->
+          <div class="rounded-2xl bg-gradient-to-br from-primary via-accent to-primary text-white p-6 sm:p-8 shadow-xl relative overflow-hidden">
+            <div class="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+              <div class="flex items-center gap-4">
+                <div class="w-16 h-16 rounded-2xl bg-white/15 backdrop-blur-sm border border-white/20 flex items-center justify-center shrink-0 p-2">
+                  <img src="images/logo-MA.png" alt="Logo MA YUPPI" class="w-full h-full object-contain">
+                </div>
+                <div>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary text-primary text-xs font-extrabold mb-2">
+                    <i class="fas fa-check-circle"></i> Akun Terverifikasi
+                  </span>
+                  <h3 class="text-xl sm:text-2xl font-serif font-bold">@ma_yuppi.official</h3>
+                  <p class="text-white/85 text-sm">MA YUPPI Soreang · Kabupaten Bandung</p>
+                </div>
+              </div>
+              <a href="https://www.instagram.com/ma.yuppi_official/" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white text-primary font-bold text-sm hover:bg-secondary transition-colors shrink-0">
+                <i class="fab fa-instagram"></i> Ikuti
+              </a>
+            </div>
+          </div>
+
+          <!-- Grid Sorotan Feed -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <a href="galeri-ma.html" class="group relative aspect-square rounded-2xl overflow-hidden bg-white shadow-md border border-gray-100">
+              <img src="images/CBT/CBT 1.jpg" alt="Kegiatan Akademik MA YUPPI"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-primary/90 via-primary/50 to-transparent text-white">
+                <p class="text-xs font-bold">Kegiatan MA</p>
+                <p class="text-[11px] text-white/85">Dokumentasi</p>
+              </div>
+            </a>
+
+            <a href="galeri-seragam.html" class="group relative aspect-square rounded-2xl overflow-hidden bg-white shadow-md border border-gray-100">
+              <img src="images/seragam/ikhwan-senin.jpeg" alt="Galeri Seragam MA YUPPI"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-primary/90 via-primary/50 to-transparent text-white">
+                <p class="text-xs font-bold">Aturan Seragam</p>
+                <p class="text-[11px] text-white/85">Galeri Seragam</p>
+              </div>
+            </a>
+
+            <a href="https://www.youtube.com/watch?v=dRNDob3qS8E" target="_blank" rel="noopener noreferrer"
+               class="col-span-2 sm:col-span-1 group relative aspect-[2/1] sm:aspect-square rounded-2xl overflow-hidden bg-white shadow-md border border-gray-100">
+              <img src="images/foto 2.png" alt="Video Profil YouTube MA YUPPI"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-primary/90 via-primary/50 to-transparent text-white flex items-end justify-between">
+                <div>
+                  <p class="text-xs font-bold">Video Profil</p>
+                  <p class="text-[11px] text-white/85">YouTube Resmi</p>
+                </div>
+                <span class="w-8 h-8 rounded-full bg-secondary text-primary flex items-center justify-center shrink-0">
+                  <i class="fas fa-play text-xs ml-0.5"></i>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
